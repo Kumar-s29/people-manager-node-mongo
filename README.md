@@ -6,17 +6,17 @@ This project implements a **RESTful Web Service** using **Node.js**, **Express.j
 
 ## ✨ Features
 
-- `GET    /api/person` → Fetch all persons
-- `POST   /api/person` → Create a new person
-- `PUT    /api/person/:id` → Update a person
-- `DELETE /api/person/:id` → Delete a person
+* `GET    /api/person` → Fetch all persons
+* `POST   /api/person` → Create a new person
+* `PUT    /api/person/:id` → Update a person
+* `DELETE /api/person/:id` → Delete a person
 
-### Person Fields:
+### Person Schema
 
-- `name` (String)
-- `age` (Number)
-- `gender` (Male/Female/Other)
-- `mobile` (String)
+* **name** (String)
+* **age** (Number)
+* **gender** (Male/Female/Other)
+* **mobile** (String)
 
 ---
 
@@ -26,10 +26,8 @@ This project implements a **RESTful Web Service** using **Node.js**, **Express.j
 
 ```bash
 git clone https://github.com/Kumar-s29/people-manager-node-mongo.git
-cd mean-assignment-taskB
+cd people-manager-node-mongo
 ```
-
-````
 
 ### 2️⃣ Install dependencies
 
@@ -49,16 +47,16 @@ mongod
 npm start
 ```
 
-API will be available at:
-👉 **http://localhost:5000/api/person**
+The API will be available at:
+👉 **[http://localhost:5000/api/person](http://localhost:5000/api/person)**
 
 ---
 
 ## 🚀 Tech Stack
 
-- **Node.js**
-- **Express.js**
-- **MongoDB (Mongoose)**
+* **Node.js**
+* **Express.js**
+* **MongoDB (Mongoose)**
 
 ---
 
@@ -67,6 +65,5 @@ API will be available at:
 👤 [Kumara Swamy Swayamvarapu](https://github.com/Kumar-s29)
 📧 [swamykumar29603@gmail.com](mailto:swamykumar29603@gmail.com)
 
-```
+---
 
-````
